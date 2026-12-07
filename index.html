@@ -1,0 +1,453 @@
+12.08 3:53 AM
+Index.html
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Manisha </title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Trebuchet MS', sans-serif;
+  background: linear-gradient(145deg, #fff5fa, #ffe1ef, #fff);
+  color: #75445e;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+section {
+  padding: 65px 20px;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+h1 {
+  font-size: clamp(38px, 9vw, 65px);
+  color: #df75a4;
+  margin: 15px 0;
+}
+
+h2 {
+  color: #d66e9e;
+  margin-bottom: 20px;
+}
+
+p {
+  line-height: 1.9;
+  font-size: 16px;
+}
+
+.subtitle {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.card {
+  max-width: 540px;
+  margin: 20px auto;
+  padding: 30px 23px;
+  background: rgba(255,255,255,0.75);
+  border: 1px solid #f8c5dc;
+  border-radius: 25px;
+  box-shadow: 0 10px 35px #e9a6c333;
+}
+
+button {
+  border: none;
+  background: linear-gradient(120deg, #f18bb8, #d9689c);
+  color: white;
+  padding: 15px 28px;
+  border-radius: 35px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 20px;
+  box-shadow: 0 6px 20px #df83ae66;
+  transition: 0.3s;
+}
+
+button:active {
+  transform: scale(.94);
+}
+
+button:hover {
+  transform: translateY(-3px);
+}
+
+.emoji {
+  font-size: 35px;
+  margin: 15px;
+}
+
+.signature {
+  font-size: 23px;
+  font-weight: bold;
+  color: #d66e9e;
+  margin-top: 25px;
+  letter-spacing: 3px;
+}
+
+footer {
+  padding: 35px 15px;
+  background: #ffe4f0;
+}
+
+.floating {
+  position: absolute;
+  animation: float 6s infinite ease-in-out;
+  opacity: .7;
+  pointer-events: none;
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0) rotate(0); }
+  50% { transform: translateY(-25px) rotate(15deg); }
+}
+
+/* Full-screen birthday celebration */
+#wishScreen {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: linear-gradient(145deg, #ffb9d8, #fff0f7, #f8c4df);
+  overflow: hidden;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+}
+
+#wishScreen.active {
+  display: flex;
+}
+
+.wishMessage {
+  position: relative;
+  z-index: 1002;
+  background: #ffffffdf;
+  padding: 30px 20px;
+  border-radius: 25px;
+  max-width: 440px;
+  width: 100%;
+  box-shadow: 0 10px 40px #bd548c44;
+  animation: appear .8s ease;
+}
+
+@keyframes appear {
+  from { transform: scale(.5); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.burst {
+  position: absolute;
+  top: -60px;
+  font-size: 30px;
+  pointer-events: none;
+  animation: rain linear forwards;
+  z-index: 1001;
+}
+
+@keyframes rain {
+  0% {
+    transform: translateY(-10vh) rotate(0deg) scale(.5);
+    opacity: 0;
+  }
+  10% { opacity: 1; }
+  100% {
+    transform: translateY(115vh) rotate(650deg) scale(1.4);
+    opacity: 0;
+  }
+}
+
+#closeWish {
+  background: #d9689c;
+}
+
+@media(max-width:480px) {
+  section { padding: 55px 17px; }
+  .card { padding: 25px 18px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="floating" style="top:10%;left:8%">🦋</div>
+<div class="floating" style="top:20%;right:10%"></div>
+<div class="floating" style="top:70%;left:7%"></div>
+<div class="floating" style="top:80%;right:8%">✨</div>
+
+<!-- HERO -->
+<section class="hero">
+
+  <div class="emoji"> 🧸 </div>
+
+  <p class="subtitle">
+    A little surprise made with lots of love...
+  </p>
+
+  <h1>Happy Birthday<br>Manisha! </h1>
+
+  <p>
+    Aaj ka din thoda special hai,<br>
+    kyunki aaj ek bahut special insaan ka birthday hai. 
+  </p>
+
+  <button onclick="document.getElementById('message').scrollIntoView({behavior:'smooth'})">
+    Open Your Surprise 
+  </button>
+
+  <div class="emoji">🦋   ✨</div>
+
+</section>
+
+<!-- HEARTFELT MESSAGE -->
+<section id="message">
+
+  <div class="card">
+
+    <div class="emoji">🧸</div>
+
+    <h2>Dear Manisha...</h2>
+
+    <p>
+      Pata nahi kaise shuru karun, par kuch log life mein
+      aise hote hain jo bina kisi special reason ke bhi
+      bahut special ban jaate hain. 
+      <br><br>
+
+      Tumhari smile hamesha bani rahe,
+      tumhare chehre par khushi kabhi kam na ho,
+      aur tumhari life mein har woh cheez aaye
+      jiska tumne kabhi sapna dekha ho. 
+      <br><br>
+
+      Hamesha aise hi rehna,
+      apni cute si smile ke saath,
+      apni alag si personality ke saath. 🦋
+      <br><br>
+
+      Kuch moments words mein explain nahi hote,
+      bas dil mein ek special jagah bana lete hain. 
+    </p>
+
+    <div class="signature">BY BHATI ✨</div>
+
+  </div>
+
+</section>
+
+<!-- BIRTHDAY WISHES -->
+<section>
+
+  <div class="card">
+
+    <div class="emoji">  🥳</div>
+
+    <h2>My Birthday Wishes For You</h2>
+
+    <p>
+      May your days be filled with happiness. 
+      <br>
+      May your dreams find their way to reality. ✨
+      <br>
+      May you always have reasons to smile. 
+      <br><br>
+
+      Aur haan, life mein kabhi apni value mat bhoolna.
+      You are special in your own way. 
+    </p>
+
+    <div class="emoji"> 🦋  </div>
+
+  </div>
+
+</section>
+
+<!-- MAKE A WISH -->
+<section>
+
+  <div class="card">
+
+    <div class="emoji">🧚‍♀️✨</div>
+
+    <h2>Now It's Your Turn, Manisha!</h2>
+
+    <p>
+      Close your eyes for a moment... 
+      <br>
+      Think about your favourite wish...
+      <br>
+      And let the universe hear it. 
+    </p>
+
+    <button onclick="makeWish()">
+      Make A Wish! 
+    </button>
+
+  </div>
+
+</section>
+
+<!-- FINAL MESSAGE -->
+<section>
+
+  <div class="card">
+
+    <h2>One Last Thing... </h2>
+
+    <p>
+      Har birthday ek nayi beginning lekar aaye,
+      har naya din tumhare liye khushiyan laaye.
+      <br><br>
+
+      Zindagi ke har mod par tumhe success mile,
+      aur tumhari aankhon mein hamesha khushi dikhe.
+      <br><br>
+
+      Keep smiling, keep shining, and keep being you. 
+      <br><br>
+
+      Once again, Happy Birthday Manisha! 
+    </p>
+
+    <div class="signature">
+      With Best Wishes,<br>
+      BY BHATI 
+    </div>
+
+  </div>
+
+</section>
+
+<footer>
+  Made specially for Manisha 
+  <br>
+  With lots of wishes and warm memories 
+</footer>
+
+<!-- FULL SCREEN CELEBRATION -->
+<div id="wishScreen">
+
+  <div class="wishMessage">
+
+    <div style="font-size:45px">🦋</div>
+
+    <h1 style="font-size:35px">
+      Your Wish Matters! ✨
+    </h1>
+
+    <p>
+      Manisha, tumhari har achhi wish poori ho. 
+      <br><br>
+
+      Tumhari life flowers ki tarah beautiful ho,
+      stars ki tarah bright ho,
+      aur har din ek nayi khushi lekar aaye. 
+      <br><br>
+
+      Keep believing in yourself! 🧸
+      <br><br>
+
+      <b>Happy Birthday, Manisha! </b>
+    </p>
+
+    <div class="signature">BY BHATI </div>
+
+    <button id="closeWish" onclick="closeWish()">
+      Back To My Surprise 
+    </button>
+
+  </div>
+
+</div>
+
+<script>
+
+const emojis = [
+  "","","","","","❤️",
+  "","","","","🪷",
+  "🦋","✨","⭐","","",
+  "","","","","",
+  "🧸","","","☁️","",
+  "🥳","","🩷","🤍"
+];
+
+let celebrationInterval;
+
+function makeWish() {
+
+  const screen = document.getElementById("wishScreen");
+
+  screen.classList.add("active");
+
+  let count = 0;
+
+  celebrationInterval = setInterval(() => {
+
+    for(let i = 0; i < 7; i++) {
+
+      const emoji = document.createElement("div");
+
+      emoji.className = "burst";
+
+      emoji.innerText =
+        emojis[Math.floor(Math.random() * emojis.length)];
+
+      emoji.style.left = Math.random() * 100 + "vw";
+
+      emoji.style.fontSize =
+        (20 + Math.random() * 30) + "px";
+
+      emoji.style.animationDuration =
+        (3 + Math.random() * 4) + "s";
+
+      screen.appendChild(emoji);
+
+      setTimeout(() => emoji.remove(), 7500);
+    }
+
+    count++;
+
+    if(count >= 45) {
+      clearInterval(celebrationInterval);
+    }
+
+  }, 100);
+
+}
+
+function closeWish() {
+
+  clearInterval(celebrationInterval);
+
+  document.getElementById("wishScreen")
+    .classList.remove("active");
+
+  document.querySelectorAll(".burst")
+    .forEach(emoji => emoji.remove());
+
+}
+
+</script>
+
+</body>
+</html>
+
